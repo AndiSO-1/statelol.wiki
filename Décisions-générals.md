@@ -22,7 +22,7 @@ Template de login : https://colorlib.com/wp/template/login-form-v3/
 Template de l'application : https://colorlib.com/wp/template/breed2/
 
 # Documentation technique
-Pour générer la documentation technique (javascript) ...
+Pour générer la documentation technique (javascript) on vas utiliser jsdoc, si nous voyons que les besoins ne sont pas satisfait, on testera autre chose en cours de projet.
 
 # Documentation de conception
-Pour générer la documentation de conception (diagramme uml classe et séquence) ...
+Pour générer la documentation de conception (diagramme uml classe et séquence) on vas utiliser astah, afin de pouvoir avoir des fonctionnalités entre les différentes pages ainsi qu'afin de découvrir une nouvelle application
