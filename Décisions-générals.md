@@ -18,8 +18,8 @@ Pourquoi VSCode ? Car VSCode possède beaucoup d'extensions installables dont un
 React a été choisi puisqu'il fait parti des langages les plus utilisés et aimés, et que nous sommes intéressé à l'apprendre.
 
 # Templates
-Template de login : https://colorlib.com/wp/template/login-form-v3/
-Template de l'application : https://colorlib.com/wp/template/breed2/
+[Template de login](https://colorlib.com/wp/template/login-form-v3/)
+[Template de l'application](https://colorlib.com/wp/template/breed2/)
 
 # Documentation technique
 Pour générer la documentation technique (javascript) on vas utiliser jsdoc, si nous voyons que les besoins ne sont pas satisfait, on testera autre chose en cours de projet.
