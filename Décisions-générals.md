@@ -1,8 +1,14 @@
 Cette page résume les décisions prises pendant le sprint 0 qui est le départ du projet.
 
 # IDE
+Nous avons décider de chacun partir sur un ide différent afin de voir si nos 2 ide serait suffisamment complet pour réaliser le projet.
+Un changement d'ide peut être fait pendant le projet si le besoin se fait sentir.
+
 ## Atom
-...
+Atom est un éditeur de texte libre pour macOS, GNU/Linux et Windows développé par GitHub. Il prend en charge des plug-ins écrits en Node.js et implémente Git Control. La plupart des extensions sont sous licence libre et sont maintenues par la communauté.
+
+Pourquoi Atom ? Car atom permet d'installer une multitude de packages crée par la communauté, qui est actif, se qui permet d'avoir des extensions à jour et utilisable.
+
 ## VS Code
 Visual Studio Code est un éditeur de code extensible développé par Microsoft pour Windows, Linux et macOS. Les fonctionnalités incluent la prise en charge du débogage, la mise en évidence de la syntaxe, la complétion intelligente du code, les snippets, la refactorisation du code et Git intégré.
 
