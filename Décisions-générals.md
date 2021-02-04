@@ -15,7 +15,7 @@ Visual Studio Code est un éditeur de code extensible développé par Microsoft 
 Pourquoi VSCode ? Car VSCode possède beaucoup d'extensions installables dont une extension pour React développée par Microsoft
 
 # Framwork
-...
+React a été choisi puisqu'il fait parti des langages les plus utilisés et aimés, et que nous sommes intéressé à l'apprendre.
 
 # Templates
 Template de login : https://colorlib.com/wp/template/login-form-v3/
