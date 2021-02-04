@@ -9,7 +9,7 @@ Atom est un éditeur de texte libre pour macOS, GNU/Linux et Windows développé
 
 Pourquoi Atom ? Car atom permet d'installer une multitude de packages crée par la communauté, qui est actif, se qui permet d'avoir des extensions à jour et utilisable.
 
-### Packages nécessaires
+### Packages nécessaires à Atom
 [Package pour react](https://github.com/orktes/atom-react)
 
 [Package pour debug le javascript](https://atom.io/packages/atom-node-debugger)
