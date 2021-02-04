@@ -31,5 +31,5 @@ React a été choisi puisqu'il fait parti des langages les plus utilisés et aim
 Pour générer la documentation technique (javascript) on vas utiliser jsdoc, si nous voyons que les besoins ne sont pas satisfait, on testera autre chose en cours de projet.
 
 # Documentation de conception
-Pour générer la documentation de conception (diagramme uml classe et séquence) on vas utiliser astah, afin de pouvoir avoir des fonctionnalités entre les différentes pages ainsi qu'afin de découvrir une nouvelle application.
-Nous avons pensé à draw.io, mais [astah](https://astah.net/) a des fonctionnalités en plus que nous voulons tester. Il est par contre moins intuitif que draw.io et moins facile d'accès (besoin d'utiliser la version communauté ainsi que d'installer l'application)
+Pour générer la documentation de conception (diagramme uml classe et séquence) on vas utiliser [astah](https://astah.net/), afin de pouvoir avoir des fonctionnalités entre les différentes pages ainsi qu'afin de découvrir une nouvelle application.
+Nous avons pensé à draw.io, mais astah a des fonctionnalités en plus que nous voulons tester. Il est par contre moins intuitif que draw.io et moins facile d'accès (besoin d'utiliser la version communauté ainsi que d'installer l'application)
