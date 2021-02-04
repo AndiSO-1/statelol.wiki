@@ -14,3 +14,9 @@ Pourquoi VSCode ? Car VSCode possède beaucoup d'extensions installables dont un
 # Templates
 Template de login : https://colorlib.com/wp/template/login-form-v3/
 Template de l'application : https://colorlib.com/wp/template/breed2/
+
+# Documentation technique
+Pour générer la documentation technique (javascript) ...
+
+# Documentation de conception
+Pour générer la documentation de conception (diagramme uml classe et séquence) ...
