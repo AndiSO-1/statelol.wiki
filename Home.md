@@ -1,1 +1,9 @@
-Welcome to the statelol wiki!
+Bienvenu au projet State de League of Legends !
+
+Le but principal (évolutif dans l'avenir) de ce projet est de faire une application web permettant à l'utilisateur de se connecter et de voir ces statistiques du jeu League of Legends.
+
+Le projet est réalisé pour le module RIA 1.
+
+Il ne contiendra pas de back-end.
+
+Ce projet est réalisé par Andi Santos Oliveira et Gabriel Rossier.
