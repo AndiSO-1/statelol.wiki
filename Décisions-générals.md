@@ -9,6 +9,11 @@ Atom est un éditeur de texte libre pour macOS, GNU/Linux et Windows développé
 
 Pourquoi Atom ? Car atom permet d'installer une multitude de packages crée par la communauté, qui est actif, se qui permet d'avoir des extensions à jour et utilisable.
 
+### Packages nécessaires
+[Package pour react](https://github.com/orktes/atom-react)
+
+[Package pour debug le javascript](https://atom.io/packages/atom-node-debugger)
+
 ## VS Code
 Visual Studio Code est un éditeur de code extensible développé par Microsoft pour Windows, Linux et macOS. Les fonctionnalités incluent la prise en charge du débogage, la mise en évidence de la syntaxe, la complétion intelligente du code, les snippets, la refactorisation du code et Git intégré.
 
