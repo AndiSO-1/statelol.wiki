@@ -22,6 +22,8 @@ Pourquoi VSCode ? Car VSCode possède beaucoup d'extensions installables dont un
 # Framwork
 React a été choisi puisqu'il fait parti des langages les plus utilisés et aimés, et que nous sommes intéressé à l'apprendre.
 
+(Faire une comparaison avec vue.js)
+
 # Templates
 [Template de login](https://colorlib.com/wp/template/login-form-v3/)
 
