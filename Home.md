@@ -7,3 +7,9 @@ Le projet est réalisé pour le module RIA 1.
 Il ne contiendra pas de back-end.
 
 Ce projet est réalisé par Andi Santos Oliveira et Gabriel Rossier.
+
+***
+
+Pages utiles de la doc : 
+
+[Décisions générales](https://github.com/AndiSO-1/statelol/wiki/D%C3%A9cisions-g%C3%A9n%C3%A9rals)
