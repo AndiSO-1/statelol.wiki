@@ -36,6 +36,11 @@ Cela nous permettra de comparer avec vue.js, qui a été utilisé au cours du mo
 # Documentation technique
 Pour générer la documentation technique (javascript) on vas utiliser jsdoc, si nous voyons que les besoins ne sont pas satisfait, on testera autre chose en cours de projet.
 
+Pour la mise en place on a suivi un [tuto](https://www.inkoop.io/blog/a-guide-to-js-docs-for-react-js/).
+
+Il suffit de lancer `npm run docs` pour générer la documentation.
+Cela crée un dossier "docs" ou l'on a juste à exécuter l'index.html pour voir le documentation générée.
+
 # Documentation de conception
 Pour générer la documentation de conception (diagramme uml classe et séquence) on vas utiliser [astah](https://astah.net/), afin de pouvoir avoir des fonctionnalités entre les différentes pages ainsi qu'afin de découvrir une nouvelle application.
 Nous avons pensé à draw.io, mais astah a des fonctionnalités en plus que nous voulons tester. Il est par contre moins intuitif que draw.io et moins facile d'accès (besoin d'utiliser la version communauté ainsi que d'installer l'application)
