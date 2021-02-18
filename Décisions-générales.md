@@ -31,6 +31,7 @@ Cela nous permettra de comparer avec vue.js, qui a été utilisé au cours du mo
 # Bonnes pratiques
 
 [Structure du projet](https://dev.to/syakirurahman/react-project-structure-best-practices-for-scalable-application-18kk)
+
 [Standards React](https://airbnb.io/javascript/react/)
 
 # Templates
