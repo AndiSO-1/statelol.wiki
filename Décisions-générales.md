@@ -23,14 +23,15 @@ Pourquoi VSCode ? Car VSCode possède beaucoup d'extensions installables dont un
 
 [Extension React](https://marketplace.visualstudio.com/items?itemName=msjsdiag.vscode-react-native)
 
-# Framwork
+# Framework
 React a été choisi puisqu'il fait parti des langages les plus utilisés (à la mode) et aimés, et que nous sommes intéressé à l'apprendre.
 
 Cela nous permettra de comparer avec vue.js, qui a été utilisé au cours du module GUI2.
 
-# Project Structure
+# Bonnes pratiques
 
-Use some [best practices](https://dev.to/syakirurahman/react-project-structure-best-practices-for-scalable-application-18kk).
+[Structure du projet](https://dev.to/syakirurahman/react-project-structure-best-practices-for-scalable-application-18kk)
+[Standards React](https://airbnb.io/javascript/react/)
 
 # Templates
 [Template de login](https://colorlib.com/wp/template/login-form-v3/)
