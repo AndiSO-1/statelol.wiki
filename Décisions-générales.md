@@ -28,6 +28,10 @@ React a été choisi puisqu'il fait parti des langages les plus utilisés (à la
 
 Cela nous permettra de comparer avec vue.js, qui a été utilisé au cours du module GUI2.
 
+# Project Structure
+
+Use some [best practices](https://dev.to/syakirurahman/react-project-structure-best-practices-for-scalable-application-18kk).
+
 # Templates
 [Template de login](https://colorlib.com/wp/template/login-form-v3/)
 
