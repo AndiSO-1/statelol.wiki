@@ -1,4 +1,4 @@
-Cette page résume les décisions prises pendant le sprint 0 qui est le départ du projet.
+Cette page résume les décisions prises pour le projet.
 
 # IDE
 Nous avons décider de chacun partir sur un ide différent afin de voir si nos 2 ide serait suffisamment complet pour réaliser le projet.
@@ -33,6 +33,11 @@ Cela nous permettra de comparer avec vue.js, qui a été utilisé au cours du mo
 [Structure du projet](https://dev.to/syakirurahman/react-project-structure-best-practices-for-scalable-application-18kk)
 
 [Standards React](https://airbnb.io/javascript/react/)
+
+## CSS
+Pour le CSS nous avons choisi d'utiliser [Bootstrap 4.6](https://getbootstrap.com/docs/4.6/getting-started/introduction/) sans utiliser la libraire [React-Bootstrap](https://react-bootstrap.github.io/). Nous ne voyons pas la nécessité des fonctionnalités proposées par React-Bootstrap.
+
+Si le besoin de CSS personnalisé se fait ressentir, nous avons décidé d'utiliser styled-components[styled-components](https://styled-components.com/). ([Référence pour les différentes possibilités](https://www.sitepoint.com/react-components-styling-options/))
 
 # Templates
 [Template de login](https://colorlib.com/wp/template/login-form-v3/)
