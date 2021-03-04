@@ -37,7 +37,7 @@ Cela nous permettra de comparer avec vue.js, qui a été utilisé au cours du mo
 ## CSS
 Pour le CSS nous avons choisi d'utiliser [Bootstrap 4.6](https://getbootstrap.com/docs/4.6/getting-started/introduction/) sans utiliser la libraire [React-Bootstrap](https://react-bootstrap.github.io/). Nous ne voyons pas la nécessité des fonctionnalités proposées par React-Bootstrap.
 
-Si le besoin de CSS personnalisé se fait ressentir, nous avons décidé d'utiliser styled-components[styled-components](https://styled-components.com/). ([Référence pour les différentes possibilités](https://www.sitepoint.com/react-components-styling-options/))
+Si le besoin de CSS personnalisé se fait ressentir, nous avons décidé d'utiliser styled-components [styled-components](https://styled-components.com/). ([Référence pour les différentes possibilités](https://www.sitepoint.com/react-components-styling-options/))
 
 # Templates
 [Template de login](https://colorlib.com/wp/template/login-form-v3/)
