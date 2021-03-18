@@ -8,6 +8,8 @@ Il ne contiendra pas de back-end.
 
 Ce projet est réalisé par Andi Santos Oliveira et Gabriel Rossier.
 
+[Website state lol](http://state-lol.net.s3-website-eu-west-1.amazonaws.com/)
+
 ***
 
 Pages utiles de la doc : 
