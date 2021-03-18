@@ -13,3 +13,5 @@ Ce projet est réalisé par Andi Santos Oliveira et Gabriel Rossier.
 Pages utiles de la doc : 
 
 [Décisions générales](https://github.com/AndiSO-1/statelol/wiki/D%C3%A9cisions-g%C3%A9n%C3%A9rales)
+
+[Environnement d'intégration](https://github.com/AndiSO-1/statelol/wiki/Environnement-d'int%C3%A9gration)
